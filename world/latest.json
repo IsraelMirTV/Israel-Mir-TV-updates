@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "variants": {
+    "tv.mir.world.mobile": {
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.9/World-Mir-TV-0.3.9-Mobile.apk",
+      "sha256": "624be39dda38d1475dc88992a472eee5df134d954cd54f7debd9517a5b3fae47",
+      "versionCode": 12,
+      "applicationId": "tv.mir.world.mobile",
+      "sizeBytes": 16068425,
+      "versionName": "0.3.9"
+    },
+    "tv.mir.world": {
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.9/World-Mir-TV-0.3.9-TV.apk",
+      "sha256": "33d978b56cf889bcbab5cac139b1aeaf36457a12a4f6a49afcd21430062afa02",
+      "versionCode": 12,
+      "applicationId": "tv.mir.world",
+      "sizeBytes": 16068425,
+      "versionName": "0.3.9"
+    }
+  }
+}
