@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "variants": {
     "tv.mir.world.mobile": {
-      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.16/World-Mir-TV-0.3.16-Mobile.apk",
-      "sha256": "2d5bc162e49e7ec78d154ac33e681cbe942c1d5b091c9dac1e63ecf421e68752",
-      "versionCode": 19,
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.17/World-Mir-TV-0.3.17-Mobile.apk",
+      "sha256": "42251f554067b638d4f15fda4f72e993e7ec319c56820b892b07ddfd5644b85c",
+      "versionCode": 20,
       "applicationId": "tv.mir.world.mobile",
-      "sizeBytes": 16105565,
-      "versionName": "0.3.16"
+      "sizeBytes": 16101538,
+      "versionName": "0.3.17"
     },
     "tv.mir.world": {
-      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.16/World-Mir-TV-0.3.16-TV.apk",
-      "sha256": "6365b05d985a2ab1057e70c9bbb624f6a1da3c2acabbf611fac99650d38aba8c",
-      "versionCode": 19,
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.17/World-Mir-TV-0.3.17-TV.apk",
+      "sha256": "72cbd8a12c10a8710cd68843338fe630f02da4d81adfe17ccbe66e1ee8516a17",
+      "versionCode": 20,
       "applicationId": "tv.mir.world",
-      "sizeBytes": 16105565,
-      "versionName": "0.3.16"
+      "sizeBytes": 16101538,
+      "versionName": "0.3.17"
     }
   }
 }
