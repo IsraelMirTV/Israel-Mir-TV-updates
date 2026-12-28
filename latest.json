@@ -10,12 +10,12 @@
       "versionName": "0.3.50"
     },
     "tv.mir.israel": {
-      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/releases/0.3.50/Israel-Mir-TV-0.3.50-TV.apk",
-      "sha256": "9ed00b5926aa34d72c5349fbcc8b4a1112e235001f0b8b16336c7edb705a4b15",
-      "versionCode": 43,
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/releases/0.3.51/Israel-Mir-TV-0.3.51-TV.apk",
+      "sha256": "a3ff364695228f845dc222cc41dfa7123195426034f4ced51b8313957b9adec4",
+      "versionCode": 44,
       "applicationId": "tv.mir.israel",
       "sizeBytes": 9804342,
-      "versionName": "0.3.50"
+      "versionName": "0.3.51"
     }
   }
 }
