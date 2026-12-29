@@ -10,12 +10,12 @@
       "versionName": "0.3.23"
     },
     "tv.mir.world": {
-      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.24/World-Mir-TV-0.3.24-TV.apk",
-      "sha256": "dc37d3246dc0fa69fea0d07adf85483148a4f62bf4973626bbd0144e9ffef3b3",
-      "versionCode": 27,
+      "apkUrl": "https://raw.githubusercontent.com/IsraelMirTV/Israel-Mir-TV-updates/main/world/releases/0.3.25/World-Mir-TV-0.3.25-TV.apk",
+      "sha256": "591cc198ce74e88efe0d11d55a49ba2d6d2655fb31b1077a9d604cafda6c6512",
+      "versionCode": 28,
       "applicationId": "tv.mir.world",
-      "sizeBytes": 16113964,
-      "versionName": "0.3.24"
+      "sizeBytes": 16240940,
+      "versionName": "0.3.25"
     }
   }
 }
